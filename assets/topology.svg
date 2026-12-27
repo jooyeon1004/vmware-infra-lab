@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="712" viewBox="0 0 1160 712" role="img">
+<title>VMware lab · physical host, networks and nested virtualization</title>
+<desc>The uplink connects only to vSwitch0. A Windows Server VM with two interfaces routes between VM Network and the internal port group on vSwitch1. The internal guests include a domain controller, two clients and a nested ESXi VM hosting vCenter. Dashed lines represent deployment, not traffic. Addresses are examples.</desc>
+<rect width="1160" height="712" rx="22" fill="#101933"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="38" y="49" font-size="30" fill="#eff5ff" font-weight="700" text-anchor="start">Network topology</text>
+<text x="1120" y="46" font-size="16" fill="#bdcce8" font-weight="700" text-anchor="end">LAB A    /    EXAMPLE ADDRESSES</text>
+<rect x="30" y="80" width="1100" height="565" rx="16" fill="#131f3d" stroke="#44577c" stroke-width="1.6"/>
+<rect x="58" y="102" width="42" height="11" rx="3" fill="#101933" stroke="#bdcce8" stroke-width="1.6"/>
+<circle cx="65" cy="107.5" r="2.5" fill="#bdcce8"/><rect x="58" y="117" width="42" height="11" rx="3" fill="#101933" stroke="#bdcce8" stroke-width="1.6"/>
+<circle cx="65" cy="122.5" r="2.5" fill="#bdcce8"/><text x="115" y="124" font-size="21" fill="#eff5ff" font-weight="700" text-anchor="start">Dell server   /   VMware ESXi</text>
+<text x="1098" y="123" font-size="18" fill="#bdcce8" font-weight="400" text-anchor="end">Physical host</text>
+<rect x="57" y="165" width="239" height="87" rx="14" fill="#202b50" stroke="#786ca8" stroke-width="1.6"/>
+<text x="75" y="198" font-size="20" fill="#c5b4ff" font-weight="700" text-anchor="start">Physical uplink</text>
+<text x="75" y="229" font-size="19" fill="#eff5ff" font-weight="400" text-anchor="start">192.0.2.0/24</text>
+<path d="M296 209H365" stroke="#c5b4ff" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="365" y="165" width="325" height="87" rx="14" fill="#252e55" stroke="#9181cf" stroke-width="1.6"/>
+<text x="387" y="198" font-size="21" fill="#c5b4ff" font-weight="700" text-anchor="start">vSwitch0</text>
+<text x="387" y="229" font-size="19" fill="#eff5ff" font-weight="400" text-anchor="start">VM Network</text>
+<path d="M690 209H775" stroke="#c5b4ff" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="775" y="158" width="323" height="136" rx="14" fill="#342e3c" stroke="#cf9c62" stroke-width="1.6"/>
+<text x="796" y="190" font-size="21" fill="#ffd18d" font-weight="700" text-anchor="start">Windows Server  ·  RRAS</text>
+<text x="796" y="225" font-size="19" fill="#c5b4ff" font-weight="700" text-anchor="start">WAN    192.0.2.20</text>
+<text x="796" y="266" font-size="19" fill="#79ebd6" font-weight="700" text-anchor="start">LAN     198.51.100.1</text>
+<path d="M936 294V331" stroke="#79ebd6" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="936" cy="294" r="5" fill="#79ebd6"/>
+<circle cx="775" cy="209" r="5" fill="#c5b4ff"/>
+<path d="M527 252V281" stroke="#c5b4ff" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="527" y="305" font-size="18" fill="#c5b4ff" font-weight="400" text-anchor="middle">ESXi management  ·  vmk0</text>
+<rect x="57" y="331" width="1041" height="66" rx="14" fill="#163c49" stroke="#55b7b5" stroke-width="1.6"/>
+<text x="80" y="372" font-size="22" fill="#79ebd6" font-weight="700" text-anchor="start">vSwitch1   /   Internal port group</text>
+<text x="1070" y="372" font-size="19" fill="#eff5ff" font-weight="400" text-anchor="end">198.51.100.0/24     ·     No physical uplink</text>
+<path d="M192 397V445" stroke="#79ebd6" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="192" cy="397" r="5" fill="#79ebd6"/>
+<rect x="57" y="445" width="270" height="167" rx="14" fill="#1c2d4c" stroke="#426680" stroke-width="1.6"/>
+<text x="75" y="482" font-size="21" fill="#eff5ff" font-weight="700" text-anchor="start">Windows Server</text>
+<text x="75" y="518" font-size="18" fill="#79ebd6" font-weight="400" text-anchor="start">AD DS  ·  DNS  ·  DHCP</text>
+<text x="75" y="563" font-size="18" fill="#bdcce8" font-weight="400" text-anchor="start">198.51.100.10</text>
+<path d="M449.5 397V445" stroke="#79ebd6" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="449.5" cy="397" r="5" fill="#79ebd6"/>
+<rect x="345" y="445" width="209" height="167" rx="14" fill="#1c2d4c" stroke="#426680" stroke-width="1.6"/>
+<text x="363" y="482" font-size="21" fill="#eff5ff" font-weight="700" text-anchor="start">Windows 10</text>
+<text x="363" y="518" font-size="18" fill="#79ebd6" font-weight="400" text-anchor="start">DHCP client</text>
+<text x="363" y="563" font-size="18" fill="#bdcce8" font-weight="400" text-anchor="start">VCSA installer</text>
+<path d="M660.5 397V445" stroke="#79ebd6" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="660.5" cy="397" r="5" fill="#79ebd6"/>
+<rect x="572" y="445" width="177" height="167" rx="14" fill="#1c2d4c" stroke="#426680" stroke-width="1.6"/>
+<text x="590" y="482" font-size="21" fill="#eff5ff" font-weight="700" text-anchor="start">Ubuntu</text>
+<text x="590" y="518" font-size="18" fill="#79ebd6" font-weight="400" text-anchor="start">DHCP client</text>
+<text x="590" y="563" font-size="18" fill="#bdcce8" font-weight="400" text-anchor="start">Linux VM</text>
+<path d="M932.5 397V445" stroke="#79ebd6" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="932.5" cy="397" r="5" fill="#79ebd6"/>
+<rect x="767" y="445" width="331" height="167" rx="14" fill="#1c2d4c" stroke="#426680" stroke-width="1.6"/>
+<text x="785" y="482" font-size="21" fill="#eff5ff" font-weight="700" text-anchor="start">Nested ESXi</text>
+<text x="785" y="518" font-size="18" fill="#79ebd6" font-weight="400" text-anchor="start">198.51.100.20</text>
+<rect x="784" y="537" width="296" height="55" rx="10" fill="#2b2d55" stroke="#8a79cc" stroke-width="1.6"/>
+<text x="932" y="571" font-size="18" fill="#c5b4ff" font-weight="700" text-anchor="middle">vCenter  ·  198.51.100.30</text>
+<path d="M449 612V629H932V593" stroke="#ffd18d" stroke-width="3" stroke-dasharray="7 7" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M925 601L932 593L939 601" stroke="#ffd18d" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44 678H81" stroke="#c5b4ff" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="94" y="684" font-size="17" fill="#bdcce8" font-weight="400" text-anchor="start">External</text>
+<path d="M218 678H255" stroke="#79ebd6" stroke-width="3" stroke-dasharray="none" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="268" y="684" font-size="17" fill="#bdcce8" font-weight="400" text-anchor="start">Internal</text>
+<path d="M390 678H427" stroke="#ffd18d" stroke-width="3" stroke-dasharray="7 7" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="440" y="684" font-size="17" fill="#bdcce8" font-weight="400" text-anchor="start">VCSA deployment from Windows 10</text>
+<text x="1118" y="684" font-size="17" fill="#bdcce8" font-weight="700" text-anchor="end">Jooyeon's Lab</text>
+</g></svg>
